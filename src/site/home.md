@@ -2,9 +2,7 @@
 
 This strange library betrays the very nature of sensible architecture; it is simultaneously claustraphobic and megalithic. I attempt to read one of the books on the shelves, but much to my dismay, nothing can be understood from the text.
 
-At the very least, the distant echoes keep me from feeling alone as I explore this vast
-[.float-right]
-  [labyrinth]
+At the very least, the distant echoes keep me from feeling alone as I explore this vast [labyrinth-offset]
 
 # about
 [bio]

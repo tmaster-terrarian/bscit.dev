@@ -249,6 +249,16 @@
     color: #fa213e;
   }
 
+  .labyrinth-offset {
+    position: relative;
+
+    .labyrinth {
+      position: absolute;
+      left: calc(1ch + 2px);
+      top: -4px;
+    }
+  }
+
   s {
     color: #ea103e;
   }
